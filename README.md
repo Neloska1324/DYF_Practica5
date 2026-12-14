@@ -40,18 +40,15 @@ Las mediciones se han tomado en **Previsualización VR** desde el mismo punto de
 ## Capturas
 
 ### Antes (`escena-inicial`)
-![Escena inicial](<img width="1275" height="742" alt="Captura de pantalla 2026-12-06 183239" src="https://github.com/user-attachments/assets/5921ec05-a751-4f70-862a-f819de302919" />
-)
+<img width="1600" height="899" alt="WhatsApp Image 2026-12-15 at 00 43 31" src="https://github.com/user-attachments/assets/f4e488bd-513a-4f81-bb79-9d4045ed0f77" />
+
 
 ### Después (`main`)
-![Escena optimizada](<img width="773" height="450" alt="Captura de pantalla 2026-12-07 232227" src="https://github.com/user-attachments/assets/8e2f62e3-bca5-459c-8d1a-9cc2371d3396" />
-)
+<img width="1600" height="899" alt="WhatsApp Image 2026-12-15 at 00 43 44" src="https://github.com/user-attachments/assets/662af047-e191-4246-807f-5f19deb89860" />
+
 
 ### Estadísticas finales en VR (`stat unit` y `stat rhi`)
-![Métricas stat unit](<img width="789" height="448" alt="Captura de pantalla 2026-12-07 232241" src="https://github.com/user-attachments/assets/90abee7c-6b94-4aec-ae6e-0c0126e87e04" />
-)
-![Métricas stat rhi](<img width="2559" height="1439" alt="Captura de pantalla 2026-12-07 232301" src="https://github.com/user-attachments/assets/2413f39a-b196-455e-b3f8-528a1a88afde" />
-)
+<img width="789" height="448" alt="WhatsApp Image 2026-12-15 at 00 44 15" src="https://github.com/user-attachments/assets/26e58978-8dac-46d1-bf07-05f48da5b927" />
 
 ## Notas sobre los resultados
 
